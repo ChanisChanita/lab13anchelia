@@ -1,0 +1,6 @@
+@lab13anchelia_HostAddress = http://localhost:5014
+
+GET {{lab13anchelia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
